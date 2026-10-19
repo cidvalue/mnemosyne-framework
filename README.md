@@ -103,6 +103,12 @@ Deeper implementation architecture and governed persistence mechanics are intent
 
 Francisco J. Mayorga, Jr.
 
+**Researcher:** [Francisco J. Mayorga, Jr.](https://franciscomayorga.com/) — AI Continuity Researcher & Author.  
+**ORCID:** [0009-0007-1372-9211](https://orcid.org/0009-0007-1372-9211)  
+**Research publications:** [Academia.edu](https://independent.academia.edu/FranciscoMayorga34)
+
+The `cidvalue` GitHub account is the researcher's existing technical identity.
+
 ---
 
 # Closing Thesis
