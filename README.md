@@ -116,3 +116,13 @@ The `cidvalue` GitHub account is the researcher's existing technical identity.
 The next major layer of AI infrastructure may not be about generating intelligence.
 
 It may be about preserving coherent continuity across humans, systems, organizations, and machine-generated cognition.
+
+---
+
+## Current research direction — December 2026
+
+The Mayorga-Mnemosyne AI Continuity Framework™ is an interdisciplinary research program investigating how human and artificial intelligence can transform knowledge and verified experience into sound decisions, effective action and increasingly sophisticated capabilities.
+
+Memory is a starting point, not the ultimate objective. The research explores how intelligence can compound over time while maintaining alignment with human intent and preventing the accumulation of errors.
+
+The Cognitive Engine is an applied research system in development. Explore our current research agenda at [The Lab at Mayorga Associates](https://mayorga-associates.com/lab).
